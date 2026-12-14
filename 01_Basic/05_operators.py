@@ -6,6 +6,9 @@
 #Hours: 1
 #Minutes: 1
 #Seconds: 15
+from os import name
+
+
 total_seconds=int(input("Enter total number of seconds : "))
 hours = total_seconds//3600
 remaining_seconds=total_seconds%3600
@@ -44,10 +47,18 @@ print("Eligible for scholarship :",age>=18 and cgpa>8.0)
  #Is the password correct?
  #Is the account locked?
 #Access should be granted only
-#  when the user is an administrator,
-#  the password is correct and the account is not locked.
+#when the user is an administrator,
+#the password is correct and the account is not locked.
 is_admin = bool(int(input("Administrator (1/0): ")))
 password_correct = bool(int(input("Correct password (1/0): ")))
 account_locked = bool(int(input("Account locked (1/0): ")))
 print("Access granted:",
       is_admin and password_correct and not account_locked)
+
+#Question 5: Cloud service checker
+#Create the following list:
+#Take a service name as input and check whether
+#it exists in the list using a membership operator.
+services = ["EC2", "S3", "IAM", "VPC"]
+present_services=input("Enter the service you want to check : ").uppe
+print("Service present :", present_services in services)
